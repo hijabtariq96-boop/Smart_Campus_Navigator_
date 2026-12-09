@@ -1,0 +1,333 @@
+{
+  "campus": {
+    "name": "Emerson University Multan",
+    "city": "Multan, Punjab, Pakistan",
+    "query": "Emerson University Multan",
+    "mapsEmbedUrl": "https://maps.google.com/maps?q=Emerson%20University%20Multan&t=&z=16&ie=UTF8&iwloc=&output=embed",
+    "mapsSearchUrl": "https://www.google.com/maps/search/?api=1&query=Emerson+University+Multan"
+  },
+  "locations": [
+    {
+      "id": "main-gate",
+      "name": "University Main Entrance",
+      "category": "Campus Landmarks",
+      "image": "images/entrance.jpg",
+      "alt": "Main entrance gate and landscaped palm trees at Emerson University Multan",
+      "block": "Main Gate & Entrance Plaza",
+      "floor": "Ground Level",
+      "description": "Primary entry point to Emerson University Multan featuring landscaped palms, security checkpoint, and direct access to central campus roads.",
+      "walkingGuide": "Enter through the main gate and follow the central avenue toward the Main Building and academic blocks.",
+      "mapQuery": "Emerson University Multan Main Gate"
+    },
+    {
+      "id": "main-building",
+      "name": "University Main Building",
+      "category": "Administration & Halls",
+      "image": "images/main-building.jpg",
+      "alt": "Facade of the Main Building at Emerson University Multan",
+      "block": "Central Administrative & Academic Block",
+      "floor": "Ground & Upper Floors",
+      "description": "Iconic campus building housing key administrative offices, student support desks, and central academic corridors.",
+      "walkingGuide": "Proceed straight along the main campus drive from the entrance to reach the Main Building facade.",
+      "mapQuery": "Emerson University Multan Main Building"
+    },
+    {
+      "id": "al-ghazali-hall",
+      "name": "Al-Ghazali Hall",
+      "category": "Administration & Halls",
+      "image": "images/al-ghazali-hall.jpg",
+      "alt": "Front view of Al-Ghazali Hall at Emerson University Multan",
+      "block": "Al-Ghazali Hall Wing",
+      "floor": "Ground & Upper Levels",
+      "description": "Prominent campus hall used for academic gatherings, seminars, student assemblies, and departmental coordination.",
+      "walkingGuide": "Located in the central campus zone near the academic wings and paved walkways.",
+      "mapQuery": "Al-Ghazali Hall Emerson University Multan"
+    },
+    {
+      "id": "chemistry-department",
+      "name": "Department of Chemistry",
+      "category": "Academic Departments",
+      "image": "images/chemistry-lab.jpg",
+      "alt": "Department of Chemistry wing at Emerson University Multan",
+      "block": "Main Building (VC Office Wall / Corridor on 1st Floor of VC Building near Urdu Dept)",
+      "floor": "Ground Floor (4 Rooms: GF-1, GF-2, GF-3, GF-4) & First Floor",
+      "description": "Academic department offering chemistry lectures and laboratory sessions. Includes 4 ground-floor rooms (GF-1 to GF-4), 2 labs (one on Ground Floor and one on First Floor), and 1 Faculty Staff Room.",
+      "walkingGuide": "Head to the Main Building near the VC Office wall (in front of VC Office / corridor on 1st floor near Urdu Department) for Chemistry rooms GF-1 to GF-4, labs, and the Faculty Staff Room.",
+      "mapQuery": "Department of Chemistry Emerson University Multan"
+    },
+    {
+      "id": "biological-environmental-sciences",
+      "name": "Department of Biological & Environmental Sciences",
+      "category": "Academic Departments",
+      "image": "images/chemistry-lab.jpg",
+      "alt": "Department of Biological and Environmental Sciences at Emerson University Multan",
+      "block": "Zoology Department Block",
+      "floor": "Ground Floor (5 Rooms: GF-01, GF-02, GF-03, GF-04, GF-05) & First Floor (Labs & Museum)",
+      "description": "Houses 5 ground-floor rooms (GF-01 to GF-05), 1 HOD office (Ground Floor) plus 4 other offices, alongside 2 labs and 1 museum located on the First Floor.",
+      "walkingGuide": "Proceed to the Zoology Department block; classrooms GF-01 to GF-05 and the HOD office are on the Ground Floor, while the 2 labs and museum are on the First Floor.",
+      "mapQuery": "Department of Biological and Environmental Sciences Emerson University Multan"
+    },
+    {
+      "id": "bioscience-technology",
+      "name": "Department of Bioscience and Technology",
+      "category": "Academic Departments",
+      "image": "images/chemistry-lab.jpg",
+      "alt": "Department of Bioscience and Technology at Emerson University Multan",
+      "block": "Zoology Main Building",
+      "floor": "First Floor (6 Consecutive Classrooms & LAB MLT-1)",
+      "description": "Located in the Zoology Main Building with 6 consecutive classrooms and LAB MLT-1 on the First Floor, plus 2 faculty offices: Office F-01 (Dr. Zeeshan Sajid) and Office F-02 (Dr. Raheela Waheed).",
+      "walkingGuide": "Enter the Zoology Main Building and take the stairs to the First Floor to reach the 6 consecutive classrooms, LAB MLT-1, and offices F-01 and F-02.",
+      "mapQuery": "Department of Bioscience and Technology Emerson University Multan"
+    },
+    {
+      "id": "computer-science",
+      "name": "Department of Computer Science & Technologies",
+      "category": "Academic Departments",
+      "image": "images/computer-science.jpg",
+      "alt": "Department of Computer Science and Technologies building at Emerson University Multan",
+      "block": "Computing & IT Block",
+      "floor": "Ground & First Floor",
+      "description": "Dedicated department for computer science and information technology programs, programming instruction, and student project work.",
+      "walkingGuide": "Head toward the computing block along the inner campus path; classrooms and labs are organized across ground and upper levels.",
+      "mapQuery": "Department of Computer Science Emerson University Multan"
+    },
+    {
+      "id": "emerging-computing",
+      "name": "Faculty of Computing & Emerging Technologies",
+      "category": "Academic Departments",
+      "image": "images/emerging-computing.jpg",
+      "alt": "Faculty of Computing and Emerging Technologies building at Emerson University Multan",
+      "block": "Emerging Technologies Block",
+      "floor": "Ground Level",
+      "description": "Academic block supporting modern computing disciplines, practical labs, and collaborative technical learning.",
+      "walkingGuide": "Follow the central walkway to the Faculty of Computing & Emerging Technologies front plaza.",
+      "mapQuery": "Faculty of Computing Emerson University Multan"
+    },
+    {
+      "id": "business-administration",
+      "name": "Department of Business & Public Administration",
+      "category": "Academic Departments",
+      "image": "images/business-administration.jpg",
+      "alt": "Department of Business and Public Administration building at Emerson University Multan",
+      "block": "Commerce, Business & Administration Block",
+      "floor": "Ground & Upper Floors",
+      "description": "Home to business administration, commerce, economics, and public administration academic programs and faculty offices.",
+      "walkingGuide": "Walk along the shaded campus pathway to the Business & Public Administration entrance steps.",
+      "mapQuery": "Business Administration Emerson University Multan"
+    },
+    {
+      "id": "mathematics-statistics",
+      "name": "Department of Mathematics & Statistics",
+      "category": "Academic Departments",
+      "image": "images/mathematics-statistics.jpg",
+      "alt": "Department of Mathematics and Statistics building at Emerson University Multan",
+      "block": "Mathematical Sciences Block",
+      "floor": "Ground & First Floor",
+      "description": "Academic department offering foundational and advanced coursework in mathematics, discrete structures, and statistics.",
+      "walkingGuide": "Reach the Mathematical Sciences block via the academic corridor and select the ground or first-floor rooms.",
+      "mapQuery": "Mathematics Department Emerson University Multan"
+    },
+    {
+      "id": "english-department",
+      "name": "Department of English",
+      "category": "Academic Departments",
+      "image": "images/english-department.jpg",
+      "alt": "Department of English arched building at Emerson University Multan",
+      "block": "Humanities & English Block",
+      "floor": "Ground & First Floor",
+      "description": "Arched academic building hosting English literature, language, and communication classes along with faculty offices.",
+      "walkingGuide": "Walk past the central lawns to the arched facade of the Department of English.",
+      "mapQuery": "English Department Emerson University Multan"
+    },
+    {
+      "id": "media-creative-arts",
+      "name": "Media, Creative Arts & Global Political Studies",
+      "category": "Academic Departments",
+      "image": "images/media-creative-arts.jpg",
+      "alt": "Media, Creative Arts and Global Political Studies building at Emerson University Multan",
+      "block": "Media, Arts & Political Studies Block",
+      "floor": "Ground & First Floor",
+      "description": "Modern multi-bay academic block serving students in media studies, creative arts, and global political studies.",
+      "walkingGuide": "Locate the block beside the green lawn area and enter through the ground or upper balcony access.",
+      "mapQuery": "Emerson University Multan"
+    },
+    {
+      "id": "cafeteria",
+      "name": "Campus Cafeteria",
+      "category": "Student Facilities",
+      "image": "images/cafeteria.jpg",
+      "alt": "Campus Cafeteria building and menu board at Emerson University Multan",
+      "block": "Student Dining Area",
+      "floor": "Ground Level",
+      "description": "Student refreshment and dining spot offering snacks, beverages, and seating breaks between classes.",
+      "walkingGuide": "Follow the campus footpath near the shaded trees to reach the student cafeteria.",
+      "mapQuery": "Cafeteria Emerson University Multan"
+    },
+    {
+      "id": "bank",
+      "name": "Campus Bank & Corridor Wing",
+      "category": "Student Facilities",
+      "image": "images/bank.jpg",
+      "alt": "Campus Bank corridor and entrance at Emerson University Multan",
+      "block": "Banking & Corridor Wing",
+      "floor": "Ground Level",
+      "description": "On-campus banking access point supporting fee payments and routine financial transactions for students and staff.",
+      "walkingGuide": "Enter the covered corridor wing at ground level to locate the banking desk.",
+      "mapQuery": "Bank Emerson University Multan"
+    },
+    {
+      "id": "dispensary",
+      "name": "Campus Dispensary",
+      "category": "Student Facilities",
+      "image": "images/dispensary.jpg",
+      "alt": "Campus Dispensary entrance door and signage at Emerson University Multan",
+      "block": "Health & First-Aid Wing",
+      "floor": "Ground Level",
+      "description": "On-campus medical dispensary providing basic first-aid and health support during university hours.",
+      "walkingGuide": "Proceed to the ground-floor health wing and look for the Dispensary signage above the entrance.",
+      "mapQuery": "Dispensary Emerson University Multan"
+    },
+    {
+      "id": "print-shop",
+      "name": "Campus Print & Copy Shop",
+      "category": "Student Facilities",
+      "image": "images/print-shop.jpg",
+      "alt": "Campus Print Shop building surrounded by trees at Emerson University Multan",
+      "block": "Printing & Stationery Wing",
+      "floor": "Ground Level",
+      "description": "Convenient campus printing and copying facility for lecture notes, assignments, and academic documents.",
+      "walkingGuide": "Walk along the shaded path near the trees to reach the campus print shop.",
+      "mapQuery": "Emerson University Multan"
+    },
+    {
+      "id": "sports-ground",
+      "name": "Main Sports & Play Ground",
+      "category": "Sports & Grounds",
+      "image": "images/sports-ground.jpg",
+      "alt": "Main Sports and Play Ground with court and net at Emerson University Multan",
+      "block": "Outdoor Athletics & Play Ground",
+      "floor": "Open Ground",
+      "description": "Open outdoor sports and recreational ground supporting physical activity, court games, and student athletics.",
+      "walkingGuide": "Head toward the open sports ground area for outdoor athletic and recreational activities.",
+      "mapQuery": "Sports Ground Emerson University Multan"
+    },
+    {
+      "id": "girls-ground",
+      "name": "Girls Ground & Campus Lawn",
+      "category": "Sports & Grounds",
+      "image": "images/girls-ground.jpg",
+      "alt": "Girls Ground green lawn and globe monument with palm trees at Emerson University Multan",
+      "block": "Girls Ground & Lawn Area",
+      "floor": "Open Ground",
+      "description": "Green campus lawn and recreational ground featuring palm trees and open space for students.",
+      "walkingGuide": "Follow the garden path to the lawn area near the campus globe landmark.",
+      "mapQuery": "Emerson University Multan"
+    },
+    {
+      "id": "library",
+      "name": "Central Study & Reference Wing",
+      "category": "Academic Facilities",
+      "image": "images/library.jpg",
+      "alt": "Central Study and Reference Wing at Emerson University Multan",
+      "block": "Central Academic & Study Wing",
+      "floor": "Ground & Upper Floors",
+      "description": "Quiet academic reading and study wing supporting individual coursework preparation and reference reading.",
+      "walkingGuide": "Access via the central academic corridor near the Main Building.",
+      "mapQuery": "Library Emerson University Multan"
+    },
+    {
+      "id": "computer-lab",
+      "name": "Computer & Programming Laboratory",
+      "category": "Laboratories & Classrooms",
+      "image": "images/computer-lab.jpg",
+      "alt": "Computer and Programming Laboratory block at Emerson University Multan",
+      "block": "Computing & Lab Block",
+      "floor": "Ground & First Floor",
+      "description": "Practical computing lab environment for coding exercises, C++ programming practice, and project demonstrations.",
+      "walkingGuide": "Located within the computing block; check lab schedule signage outside each lab room.",
+      "mapQuery": "Computer Lab Emerson University Multan"
+    },
+    {
+      "id": "chemistry-lab",
+      "name": "Chemistry, Biology & MLT Laboratories",
+      "category": "Laboratories & Classrooms",
+      "image": "images/chemistry-lab.jpg",
+      "alt": "Science and Analytical Laboratory block at Emerson University Multan",
+      "block": "Main Building & Zoology Block",
+      "floor": "Ground & First Floor (Including LAB MLT-1 & Biological Museum)",
+      "description": "Includes 2 Chemistry Labs (Ground & First Floor), 2 Biological & Environmental Sciences Labs plus Museum (First Floor, Zoology Block), and LAB MLT-1 (First Floor, Zoology Main Building).",
+      "walkingGuide": "Visit the Main Building for Chemistry labs or the Zoology Main Building (First Floor) for Biological Sciences labs, Museum, and LAB MLT-1.",
+      "mapQuery": "Emerson University Multan"
+    },
+    {
+      "id": "classroom",
+      "name": "Departmental Classrooms & Lecture Rooms",
+      "category": "Laboratories & Classrooms",
+      "image": "images/classroom.jpg",
+      "alt": "Departmental Classrooms and Lecture Rooms at Emerson University Multan",
+      "block": "Academic Teaching Wings",
+      "floor": "Ground & First Floor",
+      "description": "Departmental classrooms across campus including Chemistry (GF-1 to GF-4), Biological & Environmental Sciences (GF-01 to GF-05), and Bioscience & Technology (6 consecutive classrooms on First Floor).",
+      "walkingGuide": "Select your department building first, then follow floor and room numbers (such as GF-01 to GF-05 or First Floor rooms) for your scheduled class.",
+      "mapQuery": "Emerson University Multan"
+    }
+  ],
+  "facilities": [
+    {
+      "id": "fac-library",
+      "title": "Study & Reference Wing",
+      "image": "images/library.jpg",
+      "alt": "Study and Reference Wing at Emerson University Multan",
+      "summary": "Dedicated academic reading and study access near the central campus hub."
+    },
+    {
+      "id": "fac-computer-lab",
+      "title": "Computer Laboratory",
+      "image": "images/computer-lab.jpg",
+      "alt": "Computer Laboratory at Emerson University Multan",
+      "summary": "Practical computing sessions for programming, coursework, and lab exercises."
+    },
+    {
+      "id": "fac-chemistry-lab",
+      "title": "Chemistry, Biology & MLT Labs",
+      "image": "images/chemistry-lab.jpg",
+      "alt": "Science Laboratory at Emerson University Multan",
+      "summary": "2 Chemistry Labs, 2 Biological Sciences Labs + Museum, and LAB MLT-1 on First Floor."
+    },
+    {
+      "id": "fac-classroom",
+      "title": "Classrooms & Lecture Halls",
+      "image": "images/classroom.jpg",
+      "alt": "Classrooms and Lecture Halls at Emerson University Multan",
+      "summary": "Departmental lecture rooms across Ground Floor (GF-1 to GF-4, GF-01 to GF-05) and First Floor."
+    },
+    {
+      "id": "fac-cafeteria",
+      "title": "Campus Cafeteria",
+      "image": "images/cafeteria.jpg",
+      "alt": "Campus Cafeteria at Emerson University Multan",
+      "summary": "Refreshments, light meals, and casual seating for students between classes."
+    },
+    {
+      "id": "fac-bank",
+      "title": "On-Campus Bank",
+      "image": "images/bank.jpg",
+      "alt": "On-Campus Bank at Emerson University Multan",
+      "summary": "Convenient financial and fee-related services within the campus corridor."
+    },
+    {
+      "id": "fac-dispensary",
+      "title": "Medical Dispensary",
+      "image": "images/dispensary.jpg",
+      "alt": "Medical Dispensary at Emerson University Multan",
+      "summary": "Basic health and first-aid support available on campus during university hours."
+    },
+    {
+      "id": "fac-print-shop",
+      "title": "Print & Copy Shop",
+      "image": "images/print-shop.jpg",
+      "alt": "Print and Copy Shop at Emerson University Multan",
+      "summary": "Printing and photocopying support for notes, assignments, and academic files."
+    }
+  ]
+}
